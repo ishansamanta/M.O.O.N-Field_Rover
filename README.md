@@ -1,70 +1,45 @@
-
-
 <div align="center">
 
-<table width="100%" style="border: none; border-collapse: collapse;">
-<tr>
-<td width="20%" align="center" valign="middle" style="border: none;">
-<img src="https://github.com/ishansamanta/M.O.O.N-Field_Rover/blob/main/media/logo.png" width="150" alt="M.O.O.N. Logo">
-</td>
+![Project photograph](media/logo.png)
 
-<td width="80%" align="center" valign="middle" style="border: none;">
+# M.O.O.N. ROVER
 
-<h1>M.O.O.N. ROVER</h1>
+**Mechatronics Oriented Observatory and Neural Navigation**
 
-<h3>Mechatronics Oriented Observatory and Neural Navigation</h3>
+### AI-powered agricultural robotics
 
-</td>
-</tr>
-</table>
+*One field scan. Four AI insights.*
 
-<h2>AI-POWERED AGRICULTURAL ROBOTICS</h2>
-
+![Project badge](https://img.shields.io/badge/SMART_INDIA_HACKATHON-2026-145DA0?style=for-the-badge)
+![Project badge](https://img.shields.io/badge/TEAM-M.O.O.N-5B4B8A?style=for-the-badge)
+![Project badge](https://img.shields.io/badge/PS_ID-SIH26210-238636?style=for-the-badge)
+![Project badge](https://img.shields.io/badge/CATEGORY-HARDWARE-D97745?style=for-the-badge)
+![Project badge](https://img.shields.io/badge/TEAM_ID-177743-2563EB?style=for-the-badge)
+![Project badge](https://img.shields.io/badge/THEME-AGRICULTURE%2C_FOOD_TECH_%26_RURAL_DEVELOPMENT-0F766E?style=for-the-badge)
 
 </div>
 
+---
 
+## Contents
 
-<div align="center">
-
-  <img src="https://img.shields.io/badge/SMART_INDIA_HACKATHON-2026-145DA0?style=for-the-badge">
-  <img src="https://img.shields.io/badge/TEAM-M.O.O.N-5B4B8A?style=for-the-badge">
-  <img src="https://img.shields.io/badge/PS_ID-SIH26210-238636?style=for-the-badge">
-  <img src="https://img.shields.io/badge/CATEGORY-HARDWARE-D97745?style=for-the-badge">
-
-  <br>
-
-  <img src="https://img.shields.io/badge/TEAM_ID-177743-2563EB?style=for-the-badge">
-
-  <br>
-
-  <img src="https://img.shields.io/badge/THEME-AGRICULTURE%2C_FOOD_TECH_%26_RURAL_DEVELOPMENT-0F766E?style=for-the-badge">
-
-</div>
+- [Project overview](#-project-at-a-glance)
+- [AI insights](#-four-agricultural-ai-insights)
+- [Rover prototype](#-rover-prototype-and-mechanical-development)
+- [System architecture](#-system-architecture)
+- [Electronics](#-electronics-sensors-and-technologies)
+- [Web dashboard](#-web-dashboard)
+- [Gallery](#-moon-gallery)
+- [Development roadmap](#-development-roadmap)
 
 ---
 
 ## 📸 Project at a glance
 
 M.O.O.N. is a student-developed agricultural rover concept that combines mobile field observation, camera-based computer vision, environmental sensing and AI/cloud processing. It is intended to collect information from multiple field locations and present useful observations through a digital dashboard.
-### Note: This project is under rigorous research and development phase and the data may change as per the requirement, so kindly refer to the "Inventory & Work Logs.txt" for keeping a track of work updates. Thank you
+**Development note:** This project is under rigorous research and development phase and the data may change as per the requirement, so kindly refer to the [Inventory & Work Logs.txt](Inventory%20%26%20Work%20Logs.txt) for keeping a track of work updates. Thank you
 
-<p align="center">
-  <div align="center">
-
-
-<td align="center">
-
-</td>
-<td align="center">
-<img src="https://github.com/ishansamanta/M.O.O.N-Field_Rover/blob/main/media/WhatsApp%20Image%202026-11-22%20at%208.57.36%20PM%20(3).jpeg" width="350">
-<br>
-<b>M.O.O.N. Rover</b>
-</td>
-</tr>
-</table>
-</div>
-</p>
+![M.O.O.N. rover](media/WhatsApp%20Image%202026-11-22%20at%208.57.36%20PM%20(3).jpeg)
 
 > **Project stage:** A working four-wheel prototype and early computer-vision experiments have been documented. The expanded distributed-AI rover architecture and integrated dashboard are development targets; they should not be mistaken for completed hardware.
 
@@ -107,65 +82,41 @@ The project concept organizes its AI/ML and computer-vision work into four areas
 
 The supplied analysis screenshots show an input leaf image, a segmented leaf mask, a highlighted yellow region and a final overlay. The displayed experiment reports pixel-area estimates and percentages. These are image-analysis measurements from the shown examples, not a universal plant-health diagnosis.
 
-<p align="center">
-  <img src="https://github.com/ishansamanta/M.O.O.N-Field_Rover/blob/main/media/yellow%20index%202.jpeg" width="95%">
-</p>
+  ![Project photograph](media/yellow%20index%202.jpeg)
 
-<p align="center">
-  <img src="https://github.com/ishansamanta/M.O.O.N-Field_Rover/blob/main/media/yellow%20index.jpeg" width="95%">
-</p>
+  ![Project photograph](media/yellow%20index.jpeg)
 
 ### Soil-recognition examples
 
-<p align="center">
-  <img src="https://github.com/ishansamanta/M.O.O.N-Field_Rover/blob/main/media/WhatsApp%20Image%202026-11-22%20at%209.26.21%20PM%20(1).jpeg" height="500" width="95%">
-</p>
-
-
+  ![Project photograph](media/WhatsApp%20Image%202026-11-22%20at%209.26.21%20PM%20(1).jpeg)
 
 ### Pest-detection examples
 
-<p align="center">
-    <img src="https://github.com/ishansamanta/M.O.O.N-Field_Rover/blob/main/media/WhatsApp%20Image%202026-11-22%20at%209.26.22%20PM.jpeg"
-         width="95%">
+    ![Project photograph](media/WhatsApp%20Image%202026-11-22%20at%209.26.22%20PM.jpeg)
+
+  ▶ Watch Pest Detection Video: 
   
-  </a>
-  <br>
-  <b>▶ Watch Pest Detection Video: </b>
-  <br>
-  https://github.com/user-attachments/assets/5687132a-075f-4c32-b55d-a108fbf05c9b
-</p>
+  [Watch the pest detection video](https://github.com/user-attachments/assets/5687132a-075f-4c32-b55d-a108fbf05c9b)
+
 The labels and confidence values visible in these screenshots are model outputs for the pictured examples. They should not be interpreted as validated field-wide pest counts or model accuracy metrics.
 
 ## 🚜 Rover prototype and mechanical development
 
 The documented prototype is a **four-wheel rover** with a platform carrying electronics, wiring and sensing components. The current prototype photographs show a developing build rather than a finished, enclosed agricultural vehicle.
 
-<h1 style="font-size: 32px; margin: 0; white-space: nowrap;">
-Version 1
-</h1>
-<br>
-</h1><p align="left">
-  <img src="https://github.com/ishansamanta/M.O.O.N-Field_Rover/blob/main/media/v1.jpg" width="75%">
+### Version 1
 
-</p>
-
+  ![Project photograph](media/v1.jpg)
 
 **Prototype direction**
 - Four-wheel drive platform using four DC gear motors and motor drivers, as described in the SIH technical proposal.
 - Chassis and motor mounting are being developed and tested.
 - Sensor and camera placement are part of the modular design.
 - Mechanical protection, power distribution and field durability require further testing.
-<br>
-<h1 style="font-size: 32px; margin: 0; white-space: nowrap;">
-Current version
-</h1>
-<br>
-</h1><p align="left">
-  <img src="https://github.com/ishansamanta/M.O.O.N-Field_Rover/blob/main/media/v2.jpg" width="75%">
 
-</p>
-</p>
+### Current version
+
+  ![Project photograph](media/v2.jpg)
 
 ## 🧠 System architecture
 
@@ -173,33 +124,15 @@ The SIH proposal describes Raspberry Pi-based processing, an Arduino UNO R3, cam
 
 ### Planned distributed architecture
 
-```mermaid
-flowchart TD
-    OP[Farmer / Operator] <--> WEB[Custom M.O.O.N. Web Dashboard]
+![Planned distributed architecture showing dashboard, two Raspberry Pi units, AI modules and motor control](media/distributed-architecture.png)
 
-    subgraph ROVER[M.O.O.N. Rover]
-      CAM[USB Camera] --> PI1[Raspberry Pi 1 - 3B+]
-      PI1 -->|Frames / data| PI2[Raspberry Pi 2 - 3B+]
-      PI2 --> MM[AI Model Manager]
-      MM --> CH[Crop Health / Leaf Analysis]
-      MM --> PE[Pest Detection]
-      MM --> SO[Soil Recognition]
-      MM --> DI[ Disease Detection]
-      CH --> RES[Result Processing]
-      PE --> RES
-      SO --> RES
-      DI --> RES
-      RES --> WEB
+**Architecture in brief (mobile-readable):**
 
-      PI1 -->|Movement commands| ARD[Arduino UNO R3]
-      ARD --> MD[Motor Drivers]
-      MD --> MOT[DC Gear Motors]
-      MOT --> WH[Four-Wheel Rover]
-    end
-
-    SENS[Environmental / Obstacle Sensors] --> PI1
-    PI1 <--> WEB
-```
+- **Operator ↔ Web dashboard:** monitoring and control.
+- **USB camera + environmental / obstacle sensors → Raspberry Pi 1 (3B+):** acquisition and communication; exchanges data with the dashboard.
+- **Pi 1 → Raspberry Pi 2 (3B+) → AI model manager:** crop health, pest detection, soil recognition and disease detection.
+- **Four AI modules → Result processing → Web dashboard:** analysis results.
+- **Pi 1 → Arduino UNO R3 → Motor drivers → DC gear motors → Four-wheel rover:** movement commands.
 
 **Architecture note:** This is the planned system architecture, not a claim that every block is already integrated. The SIH proposal describes Raspberry Pi 3B+ processing and Arduino UNO R3 control. The two-Pi split is the team's subsequent design direction for separating camera/communications and AI processing. The exact interface, data protocol and final deployment configuration are to be finalized during integration.
 
@@ -226,23 +159,13 @@ Additional soil sensors are an intended expansion area. The exact soil-sensor mo
 
 ### Circuit and electronics planning
 
-</h1>
-<br>
-</h1><p align="left">
-  <img src="https://github.com/ishansamanta/M.O.O.N-Field_Rover/blob/main/media/pin%20connections.jpeg" width="75%">
-
-</p>
+  ![Project photograph](media/pin%20connections.jpeg)
 
 The circuit photograph is included as a development reference. Use the finalized, checked schematic and pin map before wiring or powering the rover.
 
-
 ## 🧊 3D Model & CAD Design of the Rover (UPCOMING VERSION FOR BETTER STABILITY)
 
-<p align="left">
-  <a href="https://github.com/ishansamanta/M.O.O.N-Field_Rover/blob/main/media/3d%20model%20rover.obj">
-    <b>🔗 Download the 3D Rover Model (OBJ)</b>
-  </a>
-</p>
+  [🔗 Download the 3D Rover Model (OBJ)](https://github.com/ishansamanta/M.O.O.N-Field_Rover/blob/main/media/3d%20model%20rover.obj)
 
 ## ⚙️ Methodology / process
 
@@ -268,62 +191,33 @@ Planned dashboard functions:
 - Sensor readings and device status.
 - Field observations and historical results.
 
-<p align="center">
-  <img src="https://github.com/ishansamanta/M.O.O.N-Field_Rover/blob/main/media/Screenshot%202026-11-23%20221442.png" alt="M.O.O.N. team with the rover prototype" width="100%">
-</p>
-<br>
-
+  ![Project photograph](media/Screenshot%202026-11-23%20221442.png)
 
 ## 🧪 M.O.O.N. Gallery
-<td  align="center" valign="middle">
-<h1 style="font-size: 8px; margin: 0; white-space: nowrap;">
-Our Team 
-</h1>
-<p align="center">
-  <img src="https://github.com/ishansamanta/M.O.O.N-Field_Rover/blob/main/media/WhatsApp%20Image%202026-11-22%20at%208.57.34%20PM%20(1).jpeg" alt="M.O.O.N. team with the rover prototype" height "300" width="90%">
-</p>
-<br>
 
+### Our team
 
-<table width="100%" border="0">
-<tr>
-<td width="50%" valign="top">
+![Our team](media/WhatsApp%20Image%202026-11-22%20at%208.57.34%20PM%20(1).jpeg)
 
-<a href="media/rover-chassis.jpg">
-<img src="https://github.com/ishansamanta/M.O.O.N-Field_Rover/blob/main/media/WhatsApp%20Image%202026-11-22%20at%208.57.36%20PM%20(3).jpeg" width="100%" alt="M.O.O.N. rover chassis">
-</a>
+### Rover chassis
 
-<br>
+![Rover chassis](media/WhatsApp%20Image%202026-11-22%20at%208.57.36%20PM%20(3).jpeg)
 
-<a href="media/rover-field-test.jpg">
-<img src="https://github.com/ishansamanta/M.O.O.N-Field_Rover/blob/main/media/1b2e333b-b999-4ff9-99aa-126fafdfacf6.jpg" width="100%" alt="Rover field testing">
-</a>
+### Field testing
 
-<br>
+![Field testing](media/1b2e333b-b999-4ff9-99aa-126fafdfacf6.jpg)
 
-<a href="media/team-development.jpg">
-<img src="https://github.com/ishansamanta/M.O.O.N-Field_Rover/blob/main/media/WhatsApp%20Image%202026-11-22%20at%209.26.26%20PM.jpeg" width="100%" alt="Team development work">
-</a>
+### Team development
 
-</td>
+![Team development](media/WhatsApp%20Image%202026-11-22%20at%209.26.26%20PM.jpeg)
 
-<td width="50%" valign="top">
+### Team with rover
 
-<a href="media/team-rover.jpg">
-<img src="https://github.com/ishansamanta/M.O.O.N-Field_Rover/blob/main/media/WhatsApp%20Image%202026-11-22%20at%208.57.36%20PM.jpeg" width="100%" alt="Team with M.O.O.N. rover">
-</a>
+![Team with rover](media/WhatsApp%20Image%202026-11-22%20at%208.57.36%20PM.jpeg)
 
-<br><br>
+### Electronics testing
 
-<a href="media/electronics-testing.jpg">
-<img src="https://github.com/ishansamanta/M.O.O.N-Field_Rover/blob/main/media/WhatsApp%20Image%202026-11-22%20at%208.57.37%20PM.jpeg" width="100%" alt="Electronics testing and laptop">
-</a>
-
-</td>
-</tr>
-</table>
-
-
+![Electronics testing](media/WhatsApp%20Image%202026-11-22%20at%208.57.37%20PM.jpeg)
 
 ## ✅ Feasibility, viability and risks
 
@@ -368,10 +262,10 @@ M.O.O.N. aims to enable data-driven agricultural field monitoring by combining a
 
 ## 🛣️ Development roadmap
 
-- [✔] Initial four-wheel prototype documented.
-- [✔] Initial leaf-segmentation and yellow-region analysis examples documented.
-- [✔] Soil-recognition output examples documented.
-- [✔] Pest-detection output examples documented.
+- [x] Initial four-wheel prototype documented.
+- [x] Initial leaf-segmentation and yellow-region analysis examples documented.
+- [x] Soil-recognition output examples documented.
+- [x] Pest-detection output examples documented.
 - [ ] Finalize rover chassis and mechanical assembly.
 - [ ] Finalize motor-driver and Arduino movement integration.
 - [ ] Validate sensor wiring, calibration and readings.
@@ -404,7 +298,6 @@ The SIH submission identifies these reference areas and documentation sources:
 **M.O.O.N. — Mechatronics Oriented Observatory and Neural Navigation**  
 Smart India Hackathon 2026 · Team ID 177743 · Problem Statement SIH26210
 
-<p align="center">
-  <strong>ONE FIELD SCAN. FOUR AI INSIGHTS.</strong><br>
-  <em>Smarter observation for smarter farming.</em>
-</p>
+  ONE FIELD SCAN. FOUR AI INSIGHTS.
+  Smarter observation for smarter farming.
+
